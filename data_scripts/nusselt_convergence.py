@@ -9,7 +9,7 @@ large cutoff REFERENCE_BETA. For every beta_K in BETA_CUTOFFS the plotted ordina
 both evaluated on the same finite-Péclet solution. Rows show
 the axial positions in X_VALUES and columns separate the two evaluations.
 
-The figure is drawn at its printed width (the text width of the supplement), so the
+The figure is drawn at its printed width (the text width of the article), so the
 font sizes below are the printed sizes in points.
 
 Every solve is written to the CSV as soon as it finishes, and an interrupted run
@@ -38,7 +38,7 @@ REPOSITORY = Path(__file__).resolve().parents[1]
 FIGURES_DIRECTORY = REPOSITORY / "figures"
 DATA_DIRECTORY = REPOSITORY / "data_files"
 CSV_FILENAME = "nusselt_convergence_plain_vs_split.csv"
-PDF_FILENAME = "Figure_4.pdf"
+PDF_FILENAME = "Figure_5.pdf"
 X_VALUES = (1e-2, 1e-4)
 PE_VALUES = (1, 10, 100, 1000)
 REFERENCE_BETA = 1600.0
@@ -69,7 +69,7 @@ SOLVER_CONFIG = {
     "projection_space": md.ProjectionSpace.Radial,
 }
 
-# Printed size: the supplement's text width (A4, 2.5 cm margins) is 160 mm.
+# Printed size: the article's text width (A4, 2.5 cm margins) is 160 mm.
 FIGURE_WIDTH_MM = 160.0
 FIGURE_HEIGHT_MM = 130.0
 LABEL_FONT_SIZE = 11

@@ -43,10 +43,10 @@ Outputs (at the root of the repository; the figures have no in-image captions)
 --------------------------------------------------------------------------------
 ``data_files/flow_equation_data.npz``  numerical data used by every selected figure;
                                        reusable by setting ``FORCE_RECOMPUTE = False``.
-``figures/Figure_1b``                  Lam_nm(kappa)/beta_nm^2 for both wall conditions,
+``figures/Figure_2b``                  Lam_nm(kappa)/beta_nm^2 for both wall conditions,
                                        against its unit bare ceiling (eq. rate_ordering) and
                                        the Bessel floor q_nm/(beta_nm^2 sqrt(kappa))
-                                       (eq. rate_large_kappa). Fig. 1b of the article.
+                                       (eq. rate_large_kappa). Fig. 2b of the article.
 
 Three diagnostic figures, not shown in the article, are drawn when added to ``FIGURES``:
 ``flow_equation_similarity_ratio``     Lam_nm(kappa)/beta_nm^2 vs kappa.
@@ -122,7 +122,7 @@ FORCE_RECOMPUTE = False                 # False: reuse DATA_FILE when its config
 USE_TEX = True                         # render labels with a real LaTeX installation
 SHOW_RATE_GUIDES = True                # draw the beta^2 ceiling and the Bessel-zero floor per mode
 MAX_CHECK_CURVES = 6                   # cap on curves in the pointwise-check figure
-FIGURES = ("rates",)                   # "rates" is Fig. 1b; also "similarity_ratio", "similarity_residual", "validation"
+FIGURES = ("rates",)                   # "rates" is Fig. 2b; also "similarity_ratio", "similarity_residual", "validation"
 # The rates figure is drawn at its printed width (the article's 160 mm text width), so
 # the sizes below are printed points.
 RATES_FIGURE_WIDTH_MM = 160.0
@@ -878,7 +878,7 @@ def figure_rates(runs: list[ModeRun]) -> None:
 
     add_encoding_legend(figure, runs, show_wall_markers=False)
     figure.subplots_adjust(left=0.105, right=0.955, top=0.985, bottom=0.235)
-    save(figure, "Figure_1b", tight=False)
+    save(figure, "Figure_2b", tight=False)
     plt.close(figure)
 
 

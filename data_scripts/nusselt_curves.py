@@ -1,7 +1,7 @@
 """Generate local isothermal Graetz Nusselt-number curves and its comparison tables.
 
-Besides the curves of Fig. 3, the script writes the fully developed Nusselt numbers and
-the comparison of the bare series with the classical values of Shah and London (Table S2).
+Besides the curves of Fig. 4, the script writes the fully developed Nusselt numbers and
+the comparison of the bare series with the classical values of Shah and London (Table 1).
 
 Edit the configuration block below, then run:
     python3 nusselt_curves.py
@@ -262,7 +262,7 @@ def plot_curves(xs, curves, developed_by_pe=None) -> None:
     for pe in PE_VALUES:
         label_curve(ax, xs, curves[pe], pe)
     FIGURES_DIRECTORY.mkdir(parents=True, exist_ok=True)
-    fig.savefig(FIGURES_DIRECTORY / "Figure_3.pdf")
+    fig.savefig(FIGURES_DIRECTORY / "Figure_4.pdf")
     plt.close(fig)
 
 
@@ -281,7 +281,7 @@ def run() -> None:
         print(f"Loading existing curve data from {curves_csv_path}...")
         xs, curves = load_curves_csv(curves_csv_path)
         plot_curves(xs, curves)
-        print(f"Saved {FIGURES_DIRECTORY / 'Figure_3.pdf'} without recomputing the curves.")
+        print(f"Saved {FIGURES_DIRECTORY / 'Figure_4.pdf'} without recomputing the curves.")
         return
     if not FORCE_RECOMPUTE:
         print(f"No cached curve data found at {curves_csv_path}; computing the curves.")

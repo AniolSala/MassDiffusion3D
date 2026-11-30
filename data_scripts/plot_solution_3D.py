@@ -11,7 +11,7 @@ cross-section.  Columns are axial positions and rows are solution families:
 The figure contains only the finite-Peclet solution.  Its coefficients are
 computed with the default weighted L2 projection.  The surfaces are drawn on a
 triangulated disk, with ``Spectral_r`` colours and fine dark mesh lines.  The
-output is ``figures/Figure_5`` at the root of the repository.
+output is ``figures/Figure_7`` at the root of the repository.
 
 Everything normally worth changing is an ALL-CAPS parameter below.  The evaluated
 fields are stored in ``DATA_FILE`` and reused on the next run while the stored
@@ -120,7 +120,7 @@ COLORBAR_TICKS = (0.0, 0.25, 0.5, 0.75, 1.0)
 COLORBAR_RECT = (0.16, 0.915, 0.68, 0.024)
 
 OUTPUT_DIR = os.path.join(REPOSITORY, "figures")
-OUTPUT_NAME = "Figure_5"
+OUTPUT_NAME = "Figure_7"
 DATA_FILE = os.path.join(REPOSITORY, "data_files", "plot_solution_3D.npz")
 FORCE_RECOMPUTE = False  # False: reuse DATA_FILE when its configuration matches
 SAVE_PDF = True

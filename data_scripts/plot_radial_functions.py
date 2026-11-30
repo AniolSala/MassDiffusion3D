@@ -11,7 +11,7 @@ finite-Peclet curves use Eq. (norm_fp),
 the bare curves are its exact ``kappa = 0`` limit.  This keeps high-order
 modes, such as ``n = 10, m = 51``, on the same meaningful scale.
 
-The output is ``figures/Figure_1a.pdf`` at the root of the repository.  Edit the module-level
+The output is ``figures/Figure_2a.pdf`` at the root of the repository.  Edit the module-level
 configuration below and run ``python3 plot_radial_functions.py``; there are no
 command-line arguments.  The plotted curves are stored in ``DATA_FILE`` and reused
 on the next run while the stored configuration matches the script's; set
@@ -308,7 +308,7 @@ def main() -> None:
     figure.subplots_adjust(left=0.085, right=0.955, top=0.885, bottom=0.145, wspace=0.3, hspace=0.14)
 
     FIGURES_DIRECTORY.mkdir(parents=True, exist_ok=True)
-    output = FIGURES_DIRECTORY / "Figure_1a.pdf"
+    output = FIGURES_DIRECTORY / "Figure_2a.pdf"
     figure.savefig(output)
     plt.close(figure)
     print(f"saved {output}")

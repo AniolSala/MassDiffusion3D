@@ -82,7 +82,7 @@ DEFS = md.definitions
 # Repository root: data_scripts/ sits in it, next to data_files/ and figures/.
 REPOSITORY = Path(__file__).resolve().parents[1]
 FIGURES_DIRECTORY = REPOSITORY / "figures"
-OUTPUT_STEM = "Figure_2"
+OUTPUT_STEM = "Figure_3"
 DATA_FILE = REPOSITORY / "data_files" / "parseval_identity_error_finite_peclet.npz"
 
 # ---------------------------------------------------------------------------

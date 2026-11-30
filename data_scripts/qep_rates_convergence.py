@@ -17,11 +17,11 @@ code. Each eigenvalue is re-evaluated as the positive root of the Rayleigh funct
 its eigenvector, which is the same Ritz value with less round-off. The constant mode of
 the zero-flux n = 0 block (Lam = 0 in both methods) is kept in the basis and not plotted.
 
-Outputs, at the root of the repository (Fig. 10 of the article):
+Outputs, at the root of the repository (Fig. 6 of the article):
     data_files/qep_rates_convergence_data.npz   bare roots, exact rates and matrix rates
                                                 for every N; reused while its stored
                                                 configuration matches.
-    figures/Figure_10.pdf, .png                  the figure.
+    figures/Figure_6.pdf, .png                   the figure.
 
 All run parameters are module-level constants below. Run with
     python3 qep_rates_convergence.py
@@ -54,7 +54,7 @@ ROOT_DIRECTORY = REPOSITORY
 FIGURES_DIRECTORY = REPOSITORY / "figures"
 DATA_DIRECTORY = REPOSITORY / "data_files"
 DATA_FILE = DATA_DIRECTORY / "qep_rates_convergence_data.npz"
-FIGURE_STEM = "Figure_10"
+FIGURE_STEM = "Figure_6"
 
 # ---------------------------------------------------------------------------
 # Run configuration. Edit directly.
